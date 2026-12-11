@@ -19,7 +19,7 @@
   },
   "homepage": "https://github.com/zuhijan/news-explorer#readme",
   "devDependencies": {
-    "@babel/cli": "~8.0.1",
+    "@babel/cli": "~8.1.5",
     "@babel/core": "~8.0.1",
     "@babel/preset-env": "~8.0.2",
     "autoprefixer": "~10.4.24",
